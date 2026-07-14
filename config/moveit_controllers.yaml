@@ -1,0 +1,23 @@
+# MoveIt uses this configuration for controller management
+
+moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControllerManager
+
+moveit_simple_controller_manager:
+  controller_names:
+    - rotating_group_controller
+    - lifting_group_controller
+    - whole_robot_controller
+
+  rotating_group_controller:
+    type: FollowJointTrajectory
+    joints:
+      - joint_rotate
+  lifting_group_controller:
+    type: FollowJointTrajectory
+    joints:
+      - joint_lift
+  whole_robot_controller:
+    type: FollowJointTrajectory
+    joints:
+      - joint_rotate
+      - joint_lift

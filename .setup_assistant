@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: lifting_platform_urdf
+    relative_path: urdf/lifting.urdf
+  srdf:
+    relative_path: config/lifting_rotating_platform.srdf
+  package_settings:
+    author_name: hsm
+    author_email: 137196922@qq.com
+    generated_timestamp: 1784016221
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

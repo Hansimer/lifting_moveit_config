@@ -1,0 +1,5 @@
+# Default initial positions for lifting_rotating_platform's ros2_control fake system
+
+initial_positions:
+  joint_lift: 0
+  joint_rotate: 0

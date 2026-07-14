@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="lifting_rotating_platform">
+    <xacro:arg name="initial_positions_file" default="initial_positions.yaml" />
+
+    <!-- Import lifting_rotating_platform urdf file -->
+    <xacro:include filename="$(find lifting_platform_urdf)/urdf/lifting.urdf" />
+
+    <!-- Import control_xacro -->
+    <xacro:include filename="lifting_rotating_platform.ros2_control.xacro" />
+
+
+    <xacro:lifting_rotating_platform_ros2_control name="FakeSystem" initial_positions_file="$(arg initial_positions_file)"/>
+
+</robot>

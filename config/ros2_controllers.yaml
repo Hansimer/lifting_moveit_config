@@ -1,0 +1,48 @@
+# This config file is used by ros2_control
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz
+
+    rotating_group_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+
+    lifting_group_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+
+    whole_robot_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+rotating_group_controller:
+  ros__parameters:
+    joints:
+      - joint_rotate
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+lifting_group_controller:
+  ros__parameters:
+    joints:
+      - joint_lift
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+whole_robot_controller:
+  ros__parameters:
+    joints:
+      - joint_rotate
+      - joint_lift
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
